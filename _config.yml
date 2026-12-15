@@ -1,0 +1,8 @@
+theme: minima
+title: Baboonnn 的学习笔记
+description: 用 GitHub 记录从第一份 Markdown 文档到个人网站的过程。
+author: Baboonnn
+lang: zh-CN
+url: "https://baboonnn.github.io"
+baseurl: "/skills-github-pages"
+timezone: Asia/Shanghai
